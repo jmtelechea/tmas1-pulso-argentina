@@ -1,10 +1,10 @@
 {
   "fingerprint": "d7d6c852b092660c8e8d49b0377a47d4fe19486658b472cf78d87a06c76a207a",
-  "generated_at": "2026-12-08T07:09:45.385812+00:00",
+  "generated_at": "2026-12-09T05:56:03.904414+00:00",
   "errors": [
-    "regulados: descarga o validación fallida (HTTPError)",
     "nucleo: descarga o validación fallida (HTTPError)",
     "ipc: descarga o validación fallida (HTTPError)",
+    "regulados: descarga o validación fallida (HTTPError)",
     "emae: descarga o validación fallida (HTTPError)",
     "emae_original: descarga o validación fallida (HTTPError)"
   ],
@@ -39,117 +39,6 @@
     ]
   },
   "series": {
-    "regulados": {
-      "id": "148.3_IREGULANAL_DICI_M_22",
-      "title": "IPC regulados",
-      "unit": "fraction",
-      "source": "INDEC",
-      "frequency": "month",
-      "url": "https://apis.datos.gob.ar/series/api/series?ids=148.3_IREGULANAL_DICI_M_22&last=180&metadata=full&representation_mode=percent_change",
-      "description": "IPC. Regulados Nacional. Base dic 2016. Mensual.",
-      "checked_at": "2026-12-05T02:56:56.888737+00:00",
-      "status": "cached",
-      "age_days": 98,
-      "lag_warning": true,
-      "data": [
-        {
-          "date": "2024-10-01",
-          "value": 0.026962073534600783
-        },
-        {
-          "date": "2024-11-01",
-          "value": 0.035436502986155194
-        },
-        {
-          "date": "2024-12-01",
-          "value": 0.033739790036057205
-        },
-        {
-          "date": "2025-01-01",
-          "value": 0.026133785432829404
-        },
-        {
-          "date": "2025-02-01",
-          "value": 0.02321236815959038
-        },
-        {
-          "date": "2025-03-01",
-          "value": 0.03207746086008356
-        },
-        {
-          "date": "2025-04-01",
-          "value": 0.017700455867495135
-        },
-        {
-          "date": "2025-05-01",
-          "value": 0.013125263584931934
-        },
-        {
-          "date": "2025-06-01",
-          "value": 0.02225695147090878
-        },
-        {
-          "date": "2025-07-01",
-          "value": 0.023055550579646145
-        },
-        {
-          "date": "2025-08-01",
-          "value": 0.02668472682030898
-        },
-        {
-          "date": "2025-09-01",
-          "value": 0.026343571065729154
-        },
-        {
-          "date": "2025-10-01",
-          "value": 0.025649365238820998
-        },
-        {
-          "date": "2025-11-01",
-          "value": 0.028887464145627373
-        },
-        {
-          "date": "2025-12-01",
-          "value": 0.03290720472648134
-        },
-        {
-          "date": "2026-01-01",
-          "value": 0.024302373998006166
-        },
-        {
-          "date": "2026-02-01",
-          "value": 0.042508903797412456
-        },
-        {
-          "date": "2026-03-01",
-          "value": 0.050824294123172686
-        },
-        {
-          "date": "2026-04-01",
-          "value": 0.046849406496116464
-        },
-        {
-          "date": "2026-05-01",
-          "value": 0.02396095631076589
-        },
-        {
-          "date": "2026-06-01",
-          "value": 0.022951919403429555
-        },
-        {
-          "date": "2026-07-01",
-          "value": 0.02127177815316572
-        },
-        {
-          "date": "2026-08-01",
-          "value": 0.022365656684014246
-        },
-        {
-          "date": "2026-09-01",
-          "value": 0.023361746789199334
-        }
-      ]
-    },
     "nucleo": {
       "id": "148.3_INUCLEONAL_DICI_M_19",
       "title": "IPC núcleo",
@@ -160,7 +49,7 @@
       "description": "IPC. Núcleo. Nacional. Base dic 2016. Mensual.",
       "checked_at": "2026-12-05T02:56:56.145954+00:00",
       "status": "cached",
-      "age_days": 98,
+      "age_days": 99,
       "lag_warning": true,
       "data": [
         {
@@ -271,7 +160,7 @@
       "description": "IPC. Tasa de variación mensual. Nivel General. Nacional. Base dic 2016.",
       "checked_at": "2026-12-05T02:56:56.741250+00:00",
       "status": "cached",
-      "age_days": 68,
+      "age_days": 69,
       "lag_warning": true,
       "data": [
         {
@@ -372,6 +261,117 @@
         }
       ]
     },
+    "regulados": {
+      "id": "148.3_IREGULANAL_DICI_M_22",
+      "title": "IPC regulados",
+      "unit": "fraction",
+      "source": "INDEC",
+      "frequency": "month",
+      "url": "https://apis.datos.gob.ar/series/api/series?ids=148.3_IREGULANAL_DICI_M_22&last=180&metadata=full&representation_mode=percent_change",
+      "description": "IPC. Regulados Nacional. Base dic 2016. Mensual.",
+      "checked_at": "2026-12-05T02:56:56.888737+00:00",
+      "status": "cached",
+      "age_days": 99,
+      "lag_warning": true,
+      "data": [
+        {
+          "date": "2024-10-01",
+          "value": 0.026962073534600783
+        },
+        {
+          "date": "2024-11-01",
+          "value": 0.035436502986155194
+        },
+        {
+          "date": "2024-12-01",
+          "value": 0.033739790036057205
+        },
+        {
+          "date": "2025-01-01",
+          "value": 0.026133785432829404
+        },
+        {
+          "date": "2025-02-01",
+          "value": 0.02321236815959038
+        },
+        {
+          "date": "2025-03-01",
+          "value": 0.03207746086008356
+        },
+        {
+          "date": "2025-04-01",
+          "value": 0.017700455867495135
+        },
+        {
+          "date": "2025-05-01",
+          "value": 0.013125263584931934
+        },
+        {
+          "date": "2025-06-01",
+          "value": 0.02225695147090878
+        },
+        {
+          "date": "2025-07-01",
+          "value": 0.023055550579646145
+        },
+        {
+          "date": "2025-08-01",
+          "value": 0.02668472682030898
+        },
+        {
+          "date": "2025-09-01",
+          "value": 0.026343571065729154
+        },
+        {
+          "date": "2025-10-01",
+          "value": 0.025649365238820998
+        },
+        {
+          "date": "2025-11-01",
+          "value": 0.028887464145627373
+        },
+        {
+          "date": "2025-12-01",
+          "value": 0.03290720472648134
+        },
+        {
+          "date": "2026-01-01",
+          "value": 0.024302373998006166
+        },
+        {
+          "date": "2026-02-01",
+          "value": 0.042508903797412456
+        },
+        {
+          "date": "2026-03-01",
+          "value": 0.050824294123172686
+        },
+        {
+          "date": "2026-04-01",
+          "value": 0.046849406496116464
+        },
+        {
+          "date": "2026-05-01",
+          "value": 0.02396095631076589
+        },
+        {
+          "date": "2026-06-01",
+          "value": 0.022951919403429555
+        },
+        {
+          "date": "2026-07-01",
+          "value": 0.02127177815316572
+        },
+        {
+          "date": "2026-08-01",
+          "value": 0.022365656684014246
+        },
+        {
+          "date": "2026-09-01",
+          "value": 0.023361746789199334
+        }
+      ]
+    },
     "dolar": {
       "id": "5",
       "title": "Dólar mayorista de referencia",
@@ -380,9 +380,9 @@
       "frequency": "day",
       "url": "https://api.bcra.gob.ar/estadisticas/v4.0/Monetarias/5?limit=1000",
       "description": "Tipo de cambio mayorista de referencia",
-      "checked_at": "2026-12-08T07:09:43.915889+00:00",
+      "checked_at": "2026-12-09T05:56:01.170915+00:00",
       "status": "verified",
-      "age_days": 4,
+      "age_days": 5,
       "lag_warning": false,
       "data": [
         {
@@ -493,7 +493,7 @@
       "description": "EMAE desestacionalizado. Base 2004",
       "checked_at": "2026-12-05T02:56:57.725011+00:00",
       "status": "cached",
-      "age_days": 129,
+      "age_days": 130,
       "lag_warning": true,
       "data": [
         {
@@ -604,7 +604,7 @@
       "description": "EMAE. Base 2004",
       "checked_at": "2026-12-05T02:56:57.692615+00:00",
       "status": "cached",
-      "age_days": 129,
+      "age_days": 130,
       "lag_warning": true,
       "data": [
         {
