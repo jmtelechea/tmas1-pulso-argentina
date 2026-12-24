@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T01:29:26.947738+00:00",
-  "fingerprint": "65dfc1914c8e56a8364da7325a933cb438cbdec61c5e54fd9e1f0bade82dc7fa",
+  "generated_at": "2026-12-24T01:35:12.630856+00:00",
+  "fingerprint": "5781e3d545b0593a34e20c427781d160a5a17ef894a423b2840b758c71bef875",
   "series": {
     "regulados": {
       "id": "148.3_IREGULANAL_DICI_M_22",
@@ -10,7 +10,7 @@
       "frequency": "month",
       "url": "https://apis.datos.gob.ar/series/api/series?ids=148.3_IREGULANAL_DICI_M_22&last=180&metadata=full&representation_mode=percent_change",
       "description": "IPC. Regulados Nacional. Base dic 2016. Mensual.",
-      "checked_at": "2026-12-23T01:29:23.827927+00:00",
+      "checked_at": "2026-12-24T01:35:10.224543+00:00",
       "status": "verified",
       "data": [
         {
@@ -482,7 +482,7 @@
           "value": 0.023361746789199334
         }
       ],
-      "age_days": 113,
+      "age_days": 114,
       "lag_warning": true
     },
     "nucleo": {
@@ -493,7 +493,7 @@
       "frequency": "month",
       "url": "https://apis.datos.gob.ar/series/api/series?ids=148.3_INUCLEONAL_DICI_M_19&last=180&metadata=full&representation_mode=percent_change",
       "description": "IPC. Núcleo. Nacional. Base dic 2016. Mensual.",
-      "checked_at": "2026-12-23T01:29:24.595754+00:00",
+      "checked_at": "2026-12-24T01:35:10.236736+00:00",
       "status": "verified",
       "data": [
         {
@@ -965,7 +965,7 @@
           "value": 0.016763482079207526
         }
       ],
-      "age_days": 113,
+      "age_days": 114,
       "lag_warning": true
     },
     "ipc": {
@@ -976,7 +976,7 @@
       "frequency": "month",
       "url": "https://apis.datos.gob.ar/series/api/series?ids=145.3_INGNACUAL_DICI_M_38&last=180&metadata=full",
       "description": "IPC. Tasa de variación mensual. Nivel General. Nacional. Base dic 2016.",
-      "checked_at": "2026-12-23T01:29:25.096767+00:00",
+      "checked_at": "2026-12-24T01:35:10.819400+00:00",
       "status": "verified",
       "data": [
         {
@@ -1452,7 +1452,7 @@
           "value": 0.0217179179269599
         }
       ],
-      "age_days": 83,
+      "age_days": 84,
       "lag_warning": true
     },
     "emae": {
@@ -1463,7 +1463,7 @@
       "frequency": "month",
       "url": "https://apis.datos.gob.ar/series/api/series?ids=143.3_NO_PR_2004_A_31&last=180&metadata=full",
       "description": "EMAE desestacionalizado. Base 2004",
-      "checked_at": "2026-12-23T01:29:25.589439+00:00",
+      "checked_at": "2026-12-24T01:35:11.214787+00:00",
       "status": "verified",
       "data": [
         {
@@ -2187,7 +2187,7 @@
           "value": 149.8907351965427
         }
       ],
-      "age_days": 144,
+      "age_days": 145,
       "lag_warning": true
     },
     "emae_original": {
@@ -2198,7 +2198,7 @@
       "frequency": "month",
       "url": "https://apis.datos.gob.ar/series/api/series?ids=143.3_NO_PR_2004_A_21&last=180&metadata=full",
       "description": "EMAE. Base 2004",
-      "checked_at": "2026-12-23T01:29:26.278741+00:00",
+      "checked_at": "2026-12-24T01:35:11.242032+00:00",
       "status": "verified",
       "data": [
         {
@@ -2922,7 +2922,7 @@
           "value": 147.75319588401308
         }
       ],
-      "age_days": 144,
+      "age_days": 145,
       "lag_warning": true
     },
     "dolar": {
@@ -2933,13 +2933,9 @@
       "frequency": "day",
       "url": "https://api.bcra.gob.ar/estadisticas/v4.0/Monetarias/5?limit=1000",
       "description": "Tipo de cambio mayorista de referencia",
-      "checked_at": "2026-12-23T01:29:26.943693+00:00",
+      "checked_at": "2026-12-24T01:35:12.626720+00:00",
       "status": "verified",
       "data": [
-        {
-          "date": "2022-11-03",
-          "value": 157.94
-        },
         {
           "date": "2022-11-04",
           "value": 158.2667
@@ -6935,6 +6931,10 @@
         {
           "date": "2026-12-22",
           "value": 1627.707
+        },
+        {
+          "date": "2026-12-23",
+          "value": 1629.2208
         }
       ],
       "age_days": 1,
@@ -6965,8 +6965,8 @@
       {
         "topic": "cambio",
         "title": "El movimiento del dólar oficial",
-        "period": "2026-12-22",
-        "fact": "El tipo de cambio mayorista de referencia fue de $ 1.627,71 por dólar el 2026-12-22, con una variación de -0,01% frente a la observación anterior.",
+        "period": "2026-12-23",
+        "fact": "El tipo de cambio mayorista de referencia fue de $ 1.629,22 por dólar el 2026-12-23, con una variación de 0,09% frente a la observación anterior.",
         "reading": "Esta cotización corresponde al mercado oficial mayorista. Un aumento expresa una depreciación nominal del peso frente al dólar en ese mercado.",
         "limit": "No representa al dólar minorista, MEP ni CCL. Tampoco permite concluir por sí solo si hay apreciación real: eso requiere comparar precios de períodos compatibles."
       }
