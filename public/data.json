@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T01:28:20.748137+00:00",
+  "generated_at": "2026-12-26T01:23:27.728857+00:00",
   "fingerprint": "a4a037903c71cb44aa6aa0217ebed1437b66044537ac5636898e5dca5b194166",
   "series": {
     "regulados": {
@@ -10,7 +10,7 @@
       "frequency": "month",
       "url": "https://apis.datos.gob.ar/series/api/series?ids=148.3_IREGULANAL_DICI_M_22&last=180&metadata=full&representation_mode=percent_change",
       "description": "IPC. Regulados Nacional. Base dic 2016. Mensual.",
-      "checked_at": "2026-12-25T01:28:19.068751+00:00",
+      "checked_at": "2026-12-26T01:23:25.565328+00:00",
       "status": "verified",
       "data": [
         {
@@ -482,7 +482,7 @@
           "value": 0.023361746789199334
         }
       ],
-      "age_days": 115,
+      "age_days": 116,
       "lag_warning": true
     },
     "ipc": {
@@ -493,7 +493,7 @@
       "frequency": "month",
       "url": "https://apis.datos.gob.ar/series/api/series?ids=145.3_INGNACUAL_DICI_M_38&last=180&metadata=full",
       "description": "IPC. Tasa de variación mensual. Nivel General. Nacional. Base dic 2016.",
-      "checked_at": "2026-12-25T01:28:19.105464+00:00",
+      "checked_at": "2026-12-26T01:23:25.585910+00:00",
       "status": "verified",
       "data": [
         {
@@ -969,7 +969,7 @@
           "value": 0.0217179179269599
         }
       ],
-      "age_days": 85,
+      "age_days": 86,
       "lag_warning": true
     },
     "nucleo": {
@@ -980,7 +980,7 @@
       "frequency": "month",
       "url": "https://apis.datos.gob.ar/series/api/series?ids=148.3_INUCLEONAL_DICI_M_19&last=180&metadata=full&representation_mode=percent_change",
       "description": "IPC. Núcleo. Nacional. Base dic 2016. Mensual.",
-      "checked_at": "2026-12-25T01:28:19.115217+00:00",
+      "checked_at": "2026-12-26T01:23:26.149336+00:00",
       "status": "verified",
       "data": [
         {
@@ -1452,7 +1452,7 @@
           "value": 0.016763482079207526
         }
       ],
-      "age_days": 115,
+      "age_days": 116,
       "lag_warning": true
     },
     "emae": {
@@ -1463,7 +1463,7 @@
       "frequency": "month",
       "url": "https://apis.datos.gob.ar/series/api/series?ids=143.3_NO_PR_2004_A_31&last=180&metadata=full",
       "description": "EMAE desestacionalizado. Base 2004",
-      "checked_at": "2026-12-25T01:28:20.524924+00:00",
+      "checked_at": "2026-12-26T01:23:26.512992+00:00",
       "status": "verified",
       "data": [
         {
@@ -2187,7 +2187,7 @@
           "value": 149.8907351965427
         }
       ],
-      "age_days": 146,
+      "age_days": 147,
       "lag_warning": true
     },
     "emae_original": {
@@ -2198,7 +2198,7 @@
       "frequency": "month",
       "url": "https://apis.datos.gob.ar/series/api/series?ids=143.3_NO_PR_2004_A_21&last=180&metadata=full",
       "description": "EMAE. Base 2004",
-      "checked_at": "2026-12-25T01:28:20.606778+00:00",
+      "checked_at": "2026-12-26T01:23:27.112957+00:00",
       "status": "verified",
       "data": [
         {
@@ -2922,7 +2922,7 @@
           "value": 147.75319588401308
         }
       ],
-      "age_days": 146,
+      "age_days": 147,
       "lag_warning": true
     },
     "dolar": {
@@ -2933,7 +2933,7 @@
       "frequency": "day",
       "url": "https://api.bcra.gob.ar/estadisticas/v4.0/Monetarias/5?limit=1000",
       "description": "Tipo de cambio mayorista de referencia",
-      "checked_at": "2026-12-25T01:28:20.741984+00:00",
+      "checked_at": "2026-12-26T01:23:27.724276+00:00",
       "status": "verified",
       "data": [
         {
@@ -6937,7 +6937,7 @@
           "value": 1629.9277
         }
       ],
-      "age_days": 1,
+      "age_days": 2,
       "lag_warning": false
     }
   },
