@@ -1,6 +1,6 @@
 {
-  "fingerprint": "2df1505d0194f7fee0bc542863b90c470cc3f3f55dabbc906d1e44f08df8272a",
-  "generated_at": "2026-12-30T01:57:40.424516+00:00",
+  "fingerprint": "e7b73f923a6e7eea2e8f79d9727ad10e0679ebaaf4ababec11d73d3711aa603e",
+  "generated_at": "2026-12-31T01:46:05.517746+00:00",
   "errors": [],
   "base_report": {
     "kind": "descriptive",
@@ -25,8 +25,8 @@
       {
         "topic": "cambio",
         "title": "El movimiento del dólar oficial",
-        "period": "2026-12-29",
-        "fact": "El tipo de cambio mayorista de referencia fue de $ 1.629,97 por dólar el 2026-12-29, con una variación de -0,00% frente a la observación anterior.",
+        "period": "2026-12-30",
+        "fact": "El tipo de cambio mayorista de referencia fue de $ 1.628,81 por dólar el 2026-12-30, con una variación de -0,07% frente a la observación anterior.",
         "reading": "Esta cotización corresponde al mercado oficial mayorista. Un aumento expresa una depreciación nominal del peso frente al dólar en ese mercado.",
         "limit": "No representa al dólar minorista, MEP ni CCL. Tampoco permite concluir por sí solo si hay apreciación real: eso requiere comparar precios de períodos compatibles."
       }
@@ -41,9 +41,9 @@
       "frequency": "month",
       "url": "https://apis.datos.gob.ar/series/api/series?ids=148.3_IREGULANAL_DICI_M_22&last=180&metadata=full&representation_mode=percent_change",
       "description": "IPC. Regulados Nacional. Base dic 2016. Mensual.",
-      "checked_at": "2026-12-30T01:57:37.896891+00:00",
+      "checked_at": "2026-12-31T01:46:03.148130+00:00",
       "status": "verified",
-      "age_days": 120,
+      "age_days": 121,
       "lag_warning": true,
       "data": [
         {
@@ -144,117 +144,6 @@
         }
       ]
     },
-    "ipc": {
-      "id": "145.3_INGNACUAL_DICI_M_38",
-      "title": "IPC nacional",
-      "unit": "fraction",
-      "source": "INDEC",
-      "frequency": "month",
-      "url": "https://apis.datos.gob.ar/series/api/series?ids=145.3_INGNACUAL_DICI_M_38&last=180&metadata=full",
-      "description": "IPC. Tasa de variación mensual. Nivel General. Nacional. Base dic 2016.",
-      "checked_at": "2026-12-30T01:57:37.898323+00:00",
-      "status": "verified",
-      "age_days": 90,
-      "lag_warning": true,
-      "data": [
-        {
-          "date": "2024-11-01",
-          "value": 0.0242655607550836
-        },
-        {
-          "date": "2024-12-01",
-          "value": 0.0270410405146337
-        },
-        {
-          "date": "2025-01-01",
-          "value": 0.0221104801366518
-        },
-        {
-          "date": "2025-02-01",
-          "value": 0.0240162743075178
-        },
-        {
-          "date": "2025-03-01",
-          "value": 0.0372933530661216
-        },
-        {
-          "date": "2025-04-01",
-          "value": 0.0278083584485095
-        },
-        {
-          "date": "2025-05-01",
-          "value": 0.015011086343823
-        },
-        {
-          "date": "2025-06-01",
-          "value": 0.0161892488199333
-        },
-        {
-          "date": "2025-07-01",
-          "value": 0.0190168375533128
-        },
-        {
-          "date": "2025-08-01",
-          "value": 0.0187579351135027
-        },
-        {
-          "date": "2025-09-01",
-          "value": 0.0207596032395136
-        },
-        {
-          "date": "2025-10-01",
-          "value": 0.0234194310239195
-        },
-        {
-          "date": "2025-11-01",
-          "value": 0.0247291967107856
-        },
-        {
-          "date": "2025-12-01",
-          "value": 0.0284527193457171
-        },
-        {
-          "date": "2026-01-01",
-          "value": 0.0288161935366171
-        },
-        {
-          "date": "2026-02-01",
-          "value": 0.0289631907267269
-        },
-        {
-          "date": "2026-03-01",
-          "value": 0.0338262219244152
-        },
-        {
-          "date": "2026-04-01",
-          "value": 0.0258217956156745
-        },
-        {
-          "date": "2026-05-01",
-          "value": 0.0214997233499085
-        },
-        {
-          "date": "2026-06-01",
-          "value": 0.0188687146882937
-        },
-        {
-          "date": "2026-07-01",
-          "value": 0.0211377242678618
-        },
-        {
-          "date": "2026-08-01",
-          "value": 0.0165920642352028
-        },
-        {
-          "date": "2026-09-01",
-          "value": 0.0193361020320823
-        },
-        {
-          "date": "2026-10-01",
-          "value": 0.0217179179269599
-        }
-      ]
-    },
     "nucleo": {
       "id": "148.3_INUCLEONAL_DICI_M_19",
       "title": "IPC núcleo",
@@ -263,9 +152,9 @@
       "frequency": "month",
       "url": "https://apis.datos.gob.ar/series/api/series?ids=148.3_INUCLEONAL_DICI_M_19&last=180&metadata=full&representation_mode=percent_change",
       "description": "IPC. Núcleo. Nacional. Base dic 2016. Mensual.",
-      "checked_at": "2026-12-30T01:57:39.008979+00:00",
+      "checked_at": "2026-12-31T01:46:03.195135+00:00",
       "status": "verified",
-      "age_days": 120,
+      "age_days": 121,
       "lag_warning": true,
       "data": [
         {
@@ -366,6 +255,117 @@
         }
       ]
     },
+    "ipc": {
+      "id": "145.3_INGNACUAL_DICI_M_38",
+      "title": "IPC nacional",
+      "unit": "fraction",
+      "source": "INDEC",
+      "frequency": "month",
+      "url": "https://apis.datos.gob.ar/series/api/series?ids=145.3_INGNACUAL_DICI_M_38&last=180&metadata=full",
+      "description": "IPC. Tasa de variación mensual. Nivel General. Nacional. Base dic 2016.",
+      "checked_at": "2026-12-31T01:46:03.927474+00:00",
+      "status": "verified",
+      "age_days": 91,
+      "lag_warning": true,
+      "data": [
+        {
+          "date": "2024-11-01",
+          "value": 0.0242655607550836
+        },
+        {
+          "date": "2024-12-01",
+          "value": 0.0270410405146337
+        },
+        {
+          "date": "2025-01-01",
+          "value": 0.0221104801366518
+        },
+        {
+          "date": "2025-02-01",
+          "value": 0.0240162743075178
+        },
+        {
+          "date": "2025-03-01",
+          "value": 0.0372933530661216
+        },
+        {
+          "date": "2025-04-01",
+          "value": 0.0278083584485095
+        },
+        {
+          "date": "2025-05-01",
+          "value": 0.015011086343823
+        },
+        {
+          "date": "2025-06-01",
+          "value": 0.0161892488199333
+        },
+        {
+          "date": "2025-07-01",
+          "value": 0.0190168375533128
+        },
+        {
+          "date": "2025-08-01",
+          "value": 0.0187579351135027
+        },
+        {
+          "date": "2025-09-01",
+          "value": 0.0207596032395136
+        },
+        {
+          "date": "2025-10-01",
+          "value": 0.0234194310239195
+        },
+        {
+          "date": "2025-11-01",
+          "value": 0.0247291967107856
+        },
+        {
+          "date": "2025-12-01",
+          "value": 0.0284527193457171
+        },
+        {
+          "date": "2026-01-01",
+          "value": 0.0288161935366171
+        },
+        {
+          "date": "2026-02-01",
+          "value": 0.0289631907267269
+        },
+        {
+          "date": "2026-03-01",
+          "value": 0.0338262219244152
+        },
+        {
+          "date": "2026-04-01",
+          "value": 0.0258217956156745
+        },
+        {
+          "date": "2026-05-01",
+          "value": 0.0214997233499085
+        },
+        {
+          "date": "2026-06-01",
+          "value": 0.0188687146882937
+        },
+        {
+          "date": "2026-07-01",
+          "value": 0.0211377242678618
+        },
+        {
+          "date": "2026-08-01",
+          "value": 0.0165920642352028
+        },
+        {
+          "date": "2026-09-01",
+          "value": 0.0193361020320823
+        },
+        {
+          "date": "2026-10-01",
+          "value": 0.0217179179269599
+        }
+      ]
+    },
     "emae": {
       "id": "143.3_NO_PR_2004_A_31",
       "title": "EMAE desestacionalizado",
@@ -374,9 +374,9 @@
       "frequency": "month",
       "url": "https://apis.datos.gob.ar/series/api/series?ids=143.3_NO_PR_2004_A_31&last=180&metadata=full",
       "description": "EMAE desestacionalizado. Base 2004",
-      "checked_at": "2026-12-30T01:57:39.300214+00:00",
+      "checked_at": "2026-12-31T01:46:04.654230+00:00",
       "status": "verified",
-      "age_days": 151,
+      "age_days": 152,
       "lag_warning": true,
       "data": [
         {
@@ -477,6 +477,117 @@
         }
       ]
     },
+    "dolar": {
+      "id": "5",
+      "title": "Dólar mayorista de referencia",
+      "unit": "ars_usd",
+      "source": "BCRA",
+      "frequency": "day",
+      "url": "https://api.bcra.gob.ar/estadisticas/v4.0/Monetarias/5?limit=1000",
+      "description": "Tipo de cambio mayorista de referencia",
+      "checked_at": "2026-12-31T01:46:05.030813+00:00",
+      "status": "verified",
+      "age_days": 1,
+      "lag_warning": false,
+      "data": [
+        {
+          "date": "2026-11-24",
+          "value": 1592.0227
+        },
+        {
+          "date": "2026-11-25",
+          "value": 1608.6204
+        },
+        {
+          "date": "2026-11-26",
+          "value": 1600.6872
+        },
+        {
+          "date": "2026-11-27",
+          "value": 1600.8752
+        },
+        {
+          "date": "2026-11-30",
+          "value": 1608.4695
+        },
+        {
+          "date": "2026-12-01",
+          "value": 1619.2463
+        },
+        {
+          "date": "2026-12-02",
+          "value": 1617.5855
+        },
+        {
+          "date": "2026-12-03",
+          "value": 1618.8328
+        },
+        {
+          "date": "2026-12-04",
+          "value": 1619.0835
+        },
+        {
+          "date": "2026-12-09",
+          "value": 1624.4364
+        },
+        {
+          "date": "2026-12-10",
+          "value": 1628.0915
+        },
+        {
+          "date": "2026-12-11",
+          "value": 1629.1393
+        },
+        {
+          "date": "2026-12-14",
+          "value": 1629.4082
+        },
+        {
+          "date": "2026-12-15",
+          "value": 1627.9758
+        },
+        {
+          "date": "2026-12-16",
+          "value": 1620.6107
+        },
+        {
+          "date": "2026-12-17",
+          "value": 1617.6793
+        },
+        {
+          "date": "2026-12-18",
+          "value": 1622.943
+        },
+        {
+          "date": "2026-12-21",
+          "value": 1627.8935
+        },
+        {
+          "date": "2026-12-22",
+          "value": 1627.707
+        },
+        {
+          "date": "2026-12-23",
+          "value": 1629.2208
+        },
+        {
+          "date": "2026-12-24",
+          "value": 1629.9277
+        },
+        {
+          "date": "2026-12-28",
+          "value": 1629.996
+        },
+        {
+          "date": "2026-12-29",
+          "value": 1629.9718
+        },
+        {
+          "date": "2026-12-30",
+          "value": 1628.805
+        }
+      ]
+    },
     "emae_original": {
       "id": "143.3_NO_PR_2004_A_21",
       "title": "EMAE original",
@@ -485,9 +596,9 @@
       "frequency": "month",
       "url": "https://apis.datos.gob.ar/series/api/series?ids=143.3_NO_PR_2004_A_21&last=180&metadata=full",
       "description": "EMAE. Base 2004",
-      "checked_at": "2026-12-30T01:57:39.795814+00:00",
+      "checked_at": "2026-12-31T01:46:05.514572+00:00",
       "status": "verified",
-      "age_days": 151,
+      "age_days": 152,
       "lag_warning": true,
       "data": [
         {
@@ -585,117 +696,6 @@
         {
           "date": "2026-08-01",
           "value": 147.75319588401308
-        }
-      ]
-    },
-    "dolar": {
-      "id": "5",
-      "title": "Dólar mayorista de referencia",
-      "unit": "ars_usd",
-      "source": "BCRA",
-      "frequency": "day",
-      "url": "https://api.bcra.gob.ar/estadisticas/v4.0/Monetarias/5?limit=1000",
-      "description": "Tipo de cambio mayorista de referencia",
-      "checked_at": "2026-12-30T01:57:40.419958+00:00",
-      "status": "verified",
-      "age_days": 1,
-      "lag_warning": false,
-      "data": [
-        {
-          "date": "2026-11-20",
-          "value": 1575.9572
-        },
-        {
-          "date": "2026-11-24",
-          "value": 1592.0227
-        },
-        {
-          "date": "2026-11-25",
-          "value": 1608.6204
-        },
-        {
-          "date": "2026-11-26",
-          "value": 1600.6872
-        },
-        {
-          "date": "2026-11-27",
-          "value": 1600.8752
-        },
-        {
-          "date": "2026-11-30",
-          "value": 1608.4695
-        },
-        {
-          "date": "2026-12-01",
-          "value": 1619.2463
-        },
-        {
-          "date": "2026-12-02",
-          "value": 1617.5855
-        },
-        {
-          "date": "2026-12-03",
-          "value": 1618.8328
-        },
-        {
-          "date": "2026-12-04",
-          "value": 1619.0835
-        },
-        {
-          "date": "2026-12-09",
-          "value": 1624.4364
-        },
-        {
-          "date": "2026-12-10",
-          "value": 1628.0915
-        },
-        {
-          "date": "2026-12-11",
-          "value": 1629.1393
-        },
-        {
-          "date": "2026-12-14",
-          "value": 1629.4082
-        },
-        {
-          "date": "2026-12-15",
-          "value": 1627.9758
-        },
-        {
-          "date": "2026-12-16",
-          "value": 1620.6107
-        },
-        {
-          "date": "2026-12-17",
-          "value": 1617.6793
-        },
-        {
-          "date": "2026-12-18",
-          "value": 1622.943
-        },
-        {
-          "date": "2026-12-21",
-          "value": 1627.8935
-        },
-        {
-          "date": "2026-12-22",
-          "value": 1627.707
-        },
-        {
-          "date": "2026-12-23",
-          "value": 1629.2208
-        },
-        {
-          "date": "2026-12-24",
-          "value": 1629.9277
-        },
-        {
-          "date": "2026-12-28",
-          "value": 1629.996
-        },
-        {
-          "date": "2026-12-29",
-          "value": 1629.9718
         }
       ]
     }
