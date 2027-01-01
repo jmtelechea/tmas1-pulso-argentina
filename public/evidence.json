@@ -1,6 +1,6 @@
 {
   "fingerprint": "e7b73f923a6e7eea2e8f79d9727ad10e0679ebaaf4ababec11d73d3711aa603e",
-  "generated_at": "2026-12-31T01:46:05.517746+00:00",
+  "generated_at": "2027-01-01T01:57:12.951271+00:00",
   "errors": [],
   "base_report": {
     "kind": "descriptive",
@@ -33,117 +33,6 @@
     ]
   },
   "series": {
-    "regulados": {
-      "id": "148.3_IREGULANAL_DICI_M_22",
-      "title": "IPC regulados",
-      "unit": "fraction",
-      "source": "INDEC",
-      "frequency": "month",
-      "url": "https://apis.datos.gob.ar/series/api/series?ids=148.3_IREGULANAL_DICI_M_22&last=180&metadata=full&representation_mode=percent_change",
-      "description": "IPC. Regulados Nacional. Base dic 2016. Mensual.",
-      "checked_at": "2026-12-31T01:46:03.148130+00:00",
-      "status": "verified",
-      "age_days": 121,
-      "lag_warning": true,
-      "data": [
-        {
-          "date": "2024-10-01",
-          "value": 0.026962073534600783
-        },
-        {
-          "date": "2024-11-01",
-          "value": 0.035436502986155194
-        },
-        {
-          "date": "2024-12-01",
-          "value": 0.033739790036057205
-        },
-        {
-          "date": "2025-01-01",
-          "value": 0.026133785432829404
-        },
-        {
-          "date": "2025-02-01",
-          "value": 0.02321236815959038
-        },
-        {
-          "date": "2025-03-01",
-          "value": 0.03207746086008356
-        },
-        {
-          "date": "2025-04-01",
-          "value": 0.017700455867495135
-        },
-        {
-          "date": "2025-05-01",
-          "value": 0.013125263584931934
-        },
-        {
-          "date": "2025-06-01",
-          "value": 0.02225695147090878
-        },
-        {
-          "date": "2025-07-01",
-          "value": 0.023055550579646145
-        },
-        {
-          "date": "2025-08-01",
-          "value": 0.02668472682030898
-        },
-        {
-          "date": "2025-09-01",
-          "value": 0.026343571065729154
-        },
-        {
-          "date": "2025-10-01",
-          "value": 0.025649365238820998
-        },
-        {
-          "date": "2025-11-01",
-          "value": 0.028887464145627373
-        },
-        {
-          "date": "2025-12-01",
-          "value": 0.03290720472648134
-        },
-        {
-          "date": "2026-01-01",
-          "value": 0.024302373998006166
-        },
-        {
-          "date": "2026-02-01",
-          "value": 0.042508903797412456
-        },
-        {
-          "date": "2026-03-01",
-          "value": 0.050824294123172686
-        },
-        {
-          "date": "2026-04-01",
-          "value": 0.046849406496116464
-        },
-        {
-          "date": "2026-05-01",
-          "value": 0.02396095631076589
-        },
-        {
-          "date": "2026-06-01",
-          "value": 0.022951919403429555
-        },
-        {
-          "date": "2026-07-01",
-          "value": 0.02127177815316572
-        },
-        {
-          "date": "2026-08-01",
-          "value": 0.022365656684014246
-        },
-        {
-          "date": "2026-09-01",
-          "value": 0.023361746789199334
-        }
-      ]
-    },
     "nucleo": {
       "id": "148.3_INUCLEONAL_DICI_M_19",
       "title": "IPC núcleo",
@@ -152,9 +41,9 @@
       "frequency": "month",
       "url": "https://apis.datos.gob.ar/series/api/series?ids=148.3_INUCLEONAL_DICI_M_19&last=180&metadata=full&representation_mode=percent_change",
       "description": "IPC. Núcleo. Nacional. Base dic 2016. Mensual.",
-      "checked_at": "2026-12-31T01:46:03.195135+00:00",
+      "checked_at": "2027-01-01T01:57:09.399078+00:00",
       "status": "verified",
-      "age_days": 121,
+      "age_days": 122,
       "lag_warning": true,
       "data": [
         {
@@ -263,9 +152,9 @@
       "frequency": "month",
       "url": "https://apis.datos.gob.ar/series/api/series?ids=145.3_INGNACUAL_DICI_M_38&last=180&metadata=full",
       "description": "IPC. Tasa de variación mensual. Nivel General. Nacional. Base dic 2016.",
-      "checked_at": "2026-12-31T01:46:03.927474+00:00",
+      "checked_at": "2027-01-01T01:57:09.422929+00:00",
       "status": "verified",
-      "age_days": 91,
+      "age_days": 92,
       "lag_warning": true,
       "data": [
         {
@@ -366,114 +255,225 @@
         }
       ]
     },
-    "emae": {
-      "id": "143.3_NO_PR_2004_A_31",
-      "title": "EMAE desestacionalizado",
+    "regulados": {
+      "id": "148.3_IREGULANAL_DICI_M_22",
+      "title": "IPC regulados",
+      "unit": "fraction",
+      "source": "INDEC",
+      "frequency": "month",
+      "url": "https://apis.datos.gob.ar/series/api/series?ids=148.3_IREGULANAL_DICI_M_22&last=180&metadata=full&representation_mode=percent_change",
+      "description": "IPC. Regulados Nacional. Base dic 2016. Mensual.",
+      "checked_at": "2027-01-01T01:57:10.175157+00:00",
+      "status": "verified",
+      "age_days": 122,
+      "lag_warning": true,
+      "data": [
+        {
+          "date": "2024-10-01",
+          "value": 0.026962073534600783
+        },
+        {
+          "date": "2024-11-01",
+          "value": 0.035436502986155194
+        },
+        {
+          "date": "2024-12-01",
+          "value": 0.033739790036057205
+        },
+        {
+          "date": "2025-01-01",
+          "value": 0.026133785432829404
+        },
+        {
+          "date": "2025-02-01",
+          "value": 0.02321236815959038
+        },
+        {
+          "date": "2025-03-01",
+          "value": 0.03207746086008356
+        },
+        {
+          "date": "2025-04-01",
+          "value": 0.017700455867495135
+        },
+        {
+          "date": "2025-05-01",
+          "value": 0.013125263584931934
+        },
+        {
+          "date": "2025-06-01",
+          "value": 0.02225695147090878
+        },
+        {
+          "date": "2025-07-01",
+          "value": 0.023055550579646145
+        },
+        {
+          "date": "2025-08-01",
+          "value": 0.02668472682030898
+        },
+        {
+          "date": "2025-09-01",
+          "value": 0.026343571065729154
+        },
+        {
+          "date": "2025-10-01",
+          "value": 0.025649365238820998
+        },
+        {
+          "date": "2025-11-01",
+          "value": 0.028887464145627373
+        },
+        {
+          "date": "2025-12-01",
+          "value": 0.03290720472648134
+        },
+        {
+          "date": "2026-01-01",
+          "value": 0.024302373998006166
+        },
+        {
+          "date": "2026-02-01",
+          "value": 0.042508903797412456
+        },
+        {
+          "date": "2026-03-01",
+          "value": 0.050824294123172686
+        },
+        {
+          "date": "2026-04-01",
+          "value": 0.046849406496116464
+        },
+        {
+          "date": "2026-05-01",
+          "value": 0.02396095631076589
+        },
+        {
+          "date": "2026-06-01",
+          "value": 0.022951919403429555
+        },
+        {
+          "date": "2026-07-01",
+          "value": 0.02127177815316572
+        },
+        {
+          "date": "2026-08-01",
+          "value": 0.022365656684014246
+        },
+        {
+          "date": "2026-09-01",
+          "value": 0.023361746789199334
+        }
+      ]
+    },
+    "emae_original": {
+      "id": "143.3_NO_PR_2004_A_21",
+      "title": "EMAE original",
       "unit": "index",
       "source": "INDEC",
       "frequency": "month",
-      "url": "https://apis.datos.gob.ar/series/api/series?ids=143.3_NO_PR_2004_A_31&last=180&metadata=full",
-      "description": "EMAE desestacionalizado. Base 2004",
-      "checked_at": "2026-12-31T01:46:04.654230+00:00",
+      "url": "https://apis.datos.gob.ar/series/api/series?ids=143.3_NO_PR_2004_A_21&last=180&metadata=full",
+      "description": "EMAE. Base 2004",
+      "checked_at": "2027-01-01T01:57:10.444517+00:00",
       "status": "verified",
-      "age_days": 152,
+      "age_days": 153,
       "lag_warning": true,
       "data": [
         {
           "date": "2024-09-01",
-          "value": 147.81633108952386
+          "value": 144.79669869183633
         },
         {
           "date": "2024-10-01",
-          "value": 149.0937404221376
+          "value": 148.10394119484172
         },
         {
           "date": "2024-11-01",
-          "value": 150.8676442579033
+          "value": 148.1787292147409
         },
         {
           "date": "2024-12-01",
-          "value": 151.46235486219345
+          "value": 148.67761603839233
         },
         {
           "date": "2025-01-01",
-          "value": 151.47897778241466
+          "value": 146.49668268147974
         },
         {
           "date": "2025-02-01",
-          "value": 153.5157373443335
+          "value": 141.40461912850864
         },
         {
           "date": "2025-03-01",
-          "value": 149.42869181515712
+          "value": 150.61008581723874
         },
         {
           "date": "2025-04-01",
-          "value": 152.5220646516665
+          "value": 158.93908938324
         },
         {
           "date": "2025-05-01",
-          "value": 152.45856904496563
+          "value": 165.07455518205356
         },
         {
           "date": "2025-06-01",
-          "value": 150.96451115180668
+          "value": 156.7892018243336
         },
         {
           "date": "2025-07-01",
-          "value": 151.52459822145255
+          "value": 153.77116990425543
         },
         {
           "date": "2025-08-01",
-          "value": 152.534612021521
+          "value": 150.37619425875818
         },
         {
           "date": "2025-09-01",
-          "value": 153.18947101771843
+          "value": 151.70419952434997
         },
         {
           "date": "2025-10-01",
-          "value": 153.2419815455886
+          "value": 152.83405327528675
         },
         {
           "date": "2025-11-01",
-          "value": 152.96247529242612
+          "value": 147.96987570063345
         },
         {
           "date": "2025-12-01",
-          "value": 156.00030972813954
+          "value": 153.85227192618612
         },
         {
           "date": "2026-01-01",
-          "value": 155.81632390581464
+          "value": 149.42576798860208
         },
         {
           "date": "2026-02-01",
-          "value": 152.71084849769787
+          "value": 139.30865766112606
         },
         {
           "date": "2026-03-01",
-          "value": 156.7783124397283
+          "value": 160.33207758089017
         },
         {
           "date": "2026-04-01",
-          "value": 154.65199375065603
+          "value": 162.36642188609457
         },
         {
           "date": "2026-05-01",
-          "value": 153.66017117203242
+          "value": 166.25094955665773
         },
         {
           "date": "2026-06-01",
-          "value": 154.11726382558973
+          "value": 161.65814413314962
         },
         {
           "date": "2026-07-01",
-          "value": 149.79189486575558
+          "value": 151.51213833845293
         },
         {
           "date": "2026-08-01",
-          "value": 149.8907351965427
+          "value": 147.75319588401308
         }
       ]
     },
@@ -485,9 +485,9 @@
       "frequency": "day",
       "url": "https://api.bcra.gob.ar/estadisticas/v4.0/Monetarias/5?limit=1000",
       "description": "Tipo de cambio mayorista de referencia",
-      "checked_at": "2026-12-31T01:46:05.030813+00:00",
+      "checked_at": "2027-01-01T01:57:11.263323+00:00",
       "status": "verified",
-      "age_days": 1,
+      "age_days": 2,
       "lag_warning": false,
       "data": [
         {
@@ -588,114 +588,114 @@
         }
       ]
     },
-    "emae_original": {
-      "id": "143.3_NO_PR_2004_A_21",
-      "title": "EMAE original",
+    "emae": {
+      "id": "143.3_NO_PR_2004_A_31",
+      "title": "EMAE desestacionalizado",
       "unit": "index",
       "source": "INDEC",
       "frequency": "month",
-      "url": "https://apis.datos.gob.ar/series/api/series?ids=143.3_NO_PR_2004_A_21&last=180&metadata=full",
-      "description": "EMAE. Base 2004",
-      "checked_at": "2026-12-31T01:46:05.514572+00:00",
+      "url": "https://apis.datos.gob.ar/series/api/series?ids=143.3_NO_PR_2004_A_31&last=180&metadata=full",
+      "description": "EMAE desestacionalizado. Base 2004",
+      "checked_at": "2027-01-01T01:57:12.945377+00:00",
       "status": "verified",
-      "age_days": 152,
+      "age_days": 153,
       "lag_warning": true,
       "data": [
         {
           "date": "2024-09-01",
-          "value": 144.79669869183633
+          "value": 147.81633108952386
         },
         {
           "date": "2024-10-01",
-          "value": 148.10394119484172
+          "value": 149.0937404221376
         },
         {
           "date": "2024-11-01",
-          "value": 148.1787292147409
+          "value": 150.8676442579033
         },
         {
           "date": "2024-12-01",
-          "value": 148.67761603839233
+          "value": 151.46235486219345
         },
         {
           "date": "2025-01-01",
-          "value": 146.49668268147974
+          "value": 151.47897778241466
         },
         {
           "date": "2025-02-01",
-          "value": 141.40461912850864
+          "value": 153.5157373443335
         },
         {
           "date": "2025-03-01",
-          "value": 150.61008581723874
+          "value": 149.42869181515712
         },
         {
           "date": "2025-04-01",
-          "value": 158.93908938324
+          "value": 152.5220646516665
         },
         {
           "date": "2025-05-01",
-          "value": 165.07455518205356
+          "value": 152.45856904496563
         },
         {
           "date": "2025-06-01",
-          "value": 156.7892018243336
+          "value": 150.96451115180668
         },
         {
           "date": "2025-07-01",
-          "value": 153.77116990425543
+          "value": 151.52459822145255
         },
         {
           "date": "2025-08-01",
-          "value": 150.37619425875818
+          "value": 152.534612021521
         },
         {
           "date": "2025-09-01",
-          "value": 151.70419952434997
+          "value": 153.18947101771843
         },
         {
           "date": "2025-10-01",
-          "value": 152.83405327528675
+          "value": 153.2419815455886
         },
         {
           "date": "2025-11-01",
-          "value": 147.96987570063345
+          "value": 152.96247529242612
         },
         {
           "date": "2025-12-01",
-          "value": 153.85227192618612
+          "value": 156.00030972813954
         },
         {
           "date": "2026-01-01",
-          "value": 149.42576798860208
+          "value": 155.81632390581464
         },
         {
           "date": "2026-02-01",
-          "value": 139.30865766112606
+          "value": 152.71084849769787
         },
         {
           "date": "2026-03-01",
-          "value": 160.33207758089017
+          "value": 156.7783124397283
         },
         {
           "date": "2026-04-01",
-          "value": 162.36642188609457
+          "value": 154.65199375065603
         },
         {
           "date": "2026-05-01",
-          "value": 166.25094955665773
+          "value": 153.66017117203242
         },
         {
           "date": "2026-06-01",
-          "value": 161.65814413314962
+          "value": 154.11726382558973
         },
         {
           "date": "2026-07-01",
-          "value": 151.51213833845293
+          "value": 149.79189486575558
         },
         {
           "date": "2026-08-01",
-          "value": 147.75319588401308
+          "value": 149.8907351965427
         }
       ]
     }
